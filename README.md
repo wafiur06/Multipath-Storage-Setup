@@ -1,5 +1,3 @@
-
-```
 # Multipath iSCSI Storage Setup - Oracle Linux Lab
 
 ## 📌 Environment Setup Overview
@@ -56,7 +54,7 @@ This project demonstrates how to set up an iSCSI storage target and initiator us
 
 ```
 
----
+
 
 ## ⚙️ Prerequisites
 
